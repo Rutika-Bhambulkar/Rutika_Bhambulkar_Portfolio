@@ -34,6 +34,8 @@ jobs:
 
       - name: Build React portfolio
         working-directory: frontend
+        env:
+          VITE_API_BASE_URL: https://rutika-bhambulkar-portfolio.onrender.com
         run: npm run build
 
       - name: Upload Pages artifact
