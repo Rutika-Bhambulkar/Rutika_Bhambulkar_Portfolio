@@ -8,3 +8,50 @@
 .askintro p{margin:0;color:var(--muted);font-size:13px;line-height:1.7}
 .askintro .primary{margin-left:auto;white-space:nowrap;cursor:pointer;border:0}
 @media(max-width:760px){.askintro{align-items:flex-start;flex-direction:column}.askintro .primary{margin-left:0}}
+
+
+.hero-photo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.profile-photo {
+  width: 320px;
+  height: 380px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 24px;
+  border: 1px solid rgba(115, 231, 194, 0.4);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+.photo-caption {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap: 6px;
+}
+
+.photo-caption strong {
+  color: #ffffff;
+  font-size: 18px;
+}
+
+.photo-caption span {
+  color: #9baebe;
+  font-size: 13px;
+}
+
+@media (max-width: 768px) {
+  .hero-photo {
+    margin-top: 30px;
+  }
+
+  .profile-photo {
+    width: 230px;
+    height: 280px;
+  }
+}
