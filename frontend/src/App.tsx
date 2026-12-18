@@ -1,11 +1,20 @@
 
 import { useEffect, useState } from 'react';
 import {
-  ArrowUpRight, Github, Linkedin, Mail, Bot, Menu, X, Send,
-  ShieldCheck, Activity, Zap
+  ArrowUpRight,
+  Github,
+  Linkedin,
+  Mail,
+  Bot,
+  Menu,
+  X,
+  Send,
+  ShieldCheck,
+  Activity,
+  Zap
 } from 'lucide-react';
 
-const API = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8080';
+const API = import.meta.env.VITE_API_BASE_URL || 'https://rutika-bhambulkar-portfolio.onrender.com';
 
 function App() {
   const [health, setHealth] = useState('Checking assistant service…');
